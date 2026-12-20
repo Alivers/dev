@@ -1,0 +1,6 @@
+# Process
+PROCESS-NAME,/Applications/Antigravity.app/
+PROCESS-NAME,/Users/*/.local/bin/agy
+
+# Domain
+DOMAIN-SUFFIX,gemini-api-docs-mcp.dev
